@@ -69,7 +69,7 @@
 
 ### 🔥 Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=breezyrust&theme=github-dark-blue&hide_border=true)
 
 ---
 
@@ -78,7 +78,7 @@
 
 ### 📈 Contribution Graph
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=breezyrust&theme=github-compact&hide_border=true)
 
 ---
 
