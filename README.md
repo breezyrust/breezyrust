@@ -1,4 +1,4 @@
-# 👋 Hey, I'm YOUR_NAME
+# 👋 Hey, I'm Breezy
 
 <!-- ===================== INTRO MODULE ===================== -->
 <!-- Edit this section to introduce yourself -->
