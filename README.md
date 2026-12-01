@@ -1,60 +1,49 @@
 # 👋 Hey, I'm Breezy
 
-<!-- ===================== INTRO MODULE ===================== -->
-<!-- Edit this section to introduce yourself -->
-
 ### `> whoami`
 
 💻 I'm a **developer / engineer / student** interested in building things, solving problems, and learning new technologies.
 
-- 🔭 Currently working on **A plethora of small projects**
-- 🌱 Currently learning **C# / Python**
-- 🎯 Interested in **Software Engineering / Mechanical Engineering / Gym**
+- 🔭 Currently working on **a plethora of small projects**
+- 🌱 Currently learning **C# and Python**
+- 🎯 Interested in **Software Engineering, Mechanical Engineering, and Fitness**
 - 📫 Reach me: **breezyrustyt@gmail.com**
 
 ---
 
-<!-- ===================== SOCIALS MODULE ===================== -->
-<!-- Remove any platforms you don't use -->
-
 ### 🌐 Connect with me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/breezyrust)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/conlancb/)
-[![Website](https://img.shields.io/badge/Portfolio-Website-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.cutz.lol/rare)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.cutz.lol/rare)
 
 ---
 
-<!-- ===================== TECH STACK MODULE ===================== -->
-<!-- Add/remove technologies as needed -->
-
 ### 🛠️ Tech Stack
 
-#### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=unity&logoColor=white)
+**Languages**
 
-#### Frameworks & Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+
+**Frameworks & Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
-<!-- ===================== FEATURED PROJECTS MODULE ===================== -->
-<!-- Showcase your best 2–4 projects -->
-
 ### 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Project One](PROJECT_1_URL) | Brief description of what it does | `Python` `React` |
-| [Project Two](PROJECT_2_URL) | Brief description of what it does | `JavaScript` `Node` |
-| [Project Three](PROJECT_3_URL) | Brief description of what it does | `C` `Linux` |
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| Coming Soon | New projects currently in development | `Python` |
+| Coming Soon | More projects and experiments | `C#` |
+| Coming Soon | Future builds and ideas | `Various` |
 
 ---
-
-<!-- ===================== GITHUB STATS MODULE ===================== -->
-<!-- Optional stats cards. Replace YOUR_USERNAME -->
 
 ### 📊 GitHub Stats
 
@@ -64,17 +53,11 @@
 
 ---
 
-<!-- ===================== STREAK MODULE ===================== -->
-<!-- Optional contribution streak -->
-
 ### 🔥 Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=breezyrust&theme=github-dark-blue&hide_border=true)
 
 ---
-
-<!-- ===================== ACTIVITY MODULE ===================== -->
-<!-- Optional contribution graph -->
 
 ### 📈 Contribution Graph
 
@@ -82,25 +65,19 @@
 
 ---
 
-<!-- ===================== CURRENT FOCUS MODULE ===================== -->
-<!-- Change these to reflect what you're doing now -->
-
 ### 🧠 Current Focus
 
-- Learning: `YOUR_CURRENT_SKILL`
-- Building: `YOUR_CURRENT_PROJECT`
-- Exploring: `YOUR_CURRENT_INTEREST`
+- 📚 Learning: `C# / Python`
+- 💻 Building: `Personal projects and experiments`
+- 🔍 Exploring: `Software Engineering / Mechanical Engineering`
 
 ---
 
-<!-- ===================== QUOTE MODULE ===================== -->
-<!-- Optional personal quote -->
+### 💭 Quote
 
-> "YOUR_FAVOURITE_QUOTE"
+> "Great things are built one line of code at a time."
 
 ---
-
-<!-- ===================== FOOTER MODULE ===================== -->
 
 <p align="center">
   <i>Thanks for stopping by! ⭐ Feel free to explore my repositories.</i>
