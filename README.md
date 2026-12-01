@@ -7,10 +7,10 @@
 
 💻 I'm a **developer / engineer / student** interested in building things, solving problems, and learning new technologies.
 
-- 🔭 Currently working on **[current project]**
-- 🌱 Currently learning **[technology / skill]**
-- 🎯 Interested in **[your interests]**
-- 📫 Reach me: **[your email or contact link]**
+- 🔭 Currently working on **A plethora of small projects**
+- 🌱 Currently learning **C# / Python**
+- 🎯 Interested in **Software Engineering / Mechanical Engineering / Gym**
+- 📫 Reach me: **breezyrustyt@gmail.com**
 
 ---
 
